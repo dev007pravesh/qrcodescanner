@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { Alert } from 'react-native';
 import { CameraScanner, ScanResultDisplay, ScannerHomeScreen, QRCodeGenerator } from './src/screens';
 import { ScanResult, ScanHistoryItem, AppScreen } from './src/types';
 import { generateId } from './src/utils';
@@ -79,7 +78,7 @@ export default function App() {
         <ScannerHomeScreen
           onStartScanning={startScanning}
           onNavigateToGenerator={navigateToGenerator}
-          lastScannedData={currentScanResult?.data}
+          lastScannedData={currentScanResult?.data || undefined}
         />
       )}
       

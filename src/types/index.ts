@@ -27,7 +27,7 @@ export interface ScanResultDisplayProps {
 export interface ScannerHomeScreenProps {
   onStartScanning: () => void;
   onNavigateToGenerator: () => void;
-  lastScannedData?: string;
+  lastScannedData?: string | undefined;
 }
 
 export interface QRCodeGeneratorProps {
