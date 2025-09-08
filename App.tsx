@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Alert } from 'react-native';
-import { QRScanner, ScanResultModal, HomeScreen, QRGenerator } from './src/components';
+import { CameraScanner, ScanResultDisplay, ScannerHomeScreen, QRCodeGenerator } from './src/screens';
 import { ScanResult, ScanHistoryItem, AppScreen } from './src/types';
 import { generateId } from './src/utils';
 
@@ -63,7 +63,7 @@ export default function App() {
 
   if (showScanner) {
     return (
-      <QRScanner
+      <CameraScanner
         onScan={handleScan}
         onClose={navigateToGenerator}
         scanned={scanned}
@@ -74,16 +74,16 @@ export default function App() {
   return (
     <>
       {currentScreen === 'generator' ? (
-        <QRGenerator onNavigateToScanner={navigateToScanner} />
+        <QRCodeGenerator onNavigateToScanner={navigateToScanner} />
       ) : (
-        <HomeScreen
+        <ScannerHomeScreen
           onStartScanning={startScanning}
           onNavigateToGenerator={navigateToGenerator}
           lastScannedData={currentScanResult?.data}
         />
       )}
       
-      <ScanResultModal
+      <ScanResultDisplay
         visible={showModal}
         onClose={closeModal}
         onScanAgain={scanAgain}

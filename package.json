@@ -1,15 +1,22 @@
 {
-  "name": "qrcode-scanner",
+  "name": "qr-code-scanner-generator",
   "version": "1.0.0",
+  "description": "A modern QR code scanner and generator app built with React Native and Expo",
   "main": "index.ts",
+  "keywords": ["qr-code", "scanner", "generator", "react-native", "expo", "mobile"],
+  "author": "Pravesh Singh Chauhan",
+  "license": "MIT",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "build:android": "expo build:android",
+    "build:ios": "expo build:ios",
+    "eject": "expo eject"
   },
   "dependencies": {
-    "@expo/vector-icons": "^15.0.2",
+    "@expo/vector-icons": "^14.1.0",
     "expo": "~53.0.22",
     "expo-barcode-scanner": "^13.0.1",
     "expo-camera": "^16.1.11",
@@ -17,8 +24,8 @@
     "expo-permissions": "^14.4.0",
     "expo-status-bar": "~2.2.3",
     "react": "19.0.0",
-    "react-native": "0.79.6",
-    "react-native-svg": "^15.12.1"
+    "react-native": "0.79.5",
+    "react-native-svg": "15.11.2"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",

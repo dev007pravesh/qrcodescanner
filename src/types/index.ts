@@ -10,13 +10,13 @@ export interface ScanHistoryItem extends ScanResult {
 
 export type DataType = 'url' | 'email' | 'number' | 'text' | 'image';
 
-export interface QRScannerProps {
+export interface CameraScannerProps {
   onScan: (result: ScanResult) => void;
   onClose: () => void;
   scanned: boolean;
 }
 
-export interface ScanResultModalProps {
+export interface ScanResultDisplayProps {
   visible: boolean;
   onClose: () => void;
   onScanAgain: () => void;
@@ -24,13 +24,13 @@ export interface ScanResultModalProps {
   scanHistory: ScanHistoryItem[];
 }
 
-export interface HomeScreenProps {
+export interface ScannerHomeScreenProps {
   onStartScanning: () => void;
   onNavigateToGenerator: () => void;
   lastScannedData?: string;
 }
 
-export interface QRGeneratorProps {
+export interface QRCodeGeneratorProps {
   onNavigateToScanner: () => void;
 }
 

@@ -2,9 +2,9 @@ import React from 'react';
 import { StyleSheet, Text, View, TouchableOpacity, SafeAreaView } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { Ionicons } from '@expo/vector-icons';
-import { HomeScreenProps } from '../types';
+import { ScannerHomeScreenProps } from '../types';
 
-const HomeScreen: React.FC<HomeScreenProps> = ({ onStartScanning, onNavigateToGenerator, lastScannedData }) => {
+const ScannerHomeScreen: React.FC<ScannerHomeScreenProps> = ({ onStartScanning, onNavigateToGenerator, lastScannedData }) => {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.mainContainer}>
@@ -87,7 +87,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingHorizontal: 32,
     paddingVertical: 16,
-    borderRadius: 25,
+    borderRadius: 16,
     marginBottom: 40,
     shadowColor: '#007AFF',
     shadowOffset: {
@@ -110,7 +110,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingHorizontal: 28,
     paddingVertical: 14,
-    borderRadius: 25,
+    borderRadius: 16,
     marginBottom: 40,
     shadowColor: '#34C759',
     shadowOffset: {
@@ -165,4 +165,4 @@ const styles = StyleSheet.create({
   },
 });
 
-export default HomeScreen;
+export default ScannerHomeScreen;
