@@ -23,15 +23,17 @@ const ScannerHomeScreen: React.FC<ScannerHomeScreenProps> = ({ onStartScanning, 
           </View>
         ) : null}
 
-        <TouchableOpacity style={styles.scanButton} onPress={onStartScanning}>
-          <Ionicons name="camera" size={30} color="white" />
-          <Text style={styles.scanButtonText}>Start Scanning</Text>
-        </TouchableOpacity>
+        <View style={styles.buttonContainer}>
+          <TouchableOpacity style={styles.scanButton} onPress={onStartScanning}>
+            <Ionicons name="camera" size={24} color="white" />
+            <Text style={styles.buttonText}>Start Scanning</Text>
+          </TouchableOpacity>
 
-        <TouchableOpacity style={styles.generateButton} onPress={onNavigateToGenerator}>
-          <Ionicons name="qr-code" size={24} color="white" />
-          <Text style={styles.generateButtonText}>Generate QR</Text>
-        </TouchableOpacity>
+          <TouchableOpacity style={styles.generateButton} onPress={onNavigateToGenerator}>
+            <Ionicons name="qr-code" size={24} color="white" />
+            <Text style={styles.buttonText}>Generate QR</Text>
+          </TouchableOpacity>
+        </View>
 
         <View style={styles.features}>
           <View style={styles.feature}>
@@ -81,51 +83,39 @@ const styles = StyleSheet.create({
     marginTop: 8,
     textAlign: 'center',
   },
+  buttonContainer: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    width: '100%',
+    maxWidth: 400,
+    marginBottom: 40,
+    gap: 16,
+  },
   scanButton: {
+    flex: 1,
     backgroundColor: '#007AFF',
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: 32,
+    justifyContent: 'center',
+    paddingHorizontal: 20,
     paddingVertical: 16,
     borderRadius: 16,
-    marginBottom: 40,
-    shadowColor: '#007AFF',
-    shadowOffset: {
-      width: 0,
-      height: 4,
-    },
-    shadowOpacity: 0.3,
-    shadowRadius: 8,
-    elevation: 8,
-  },
-  scanButtonText: {
-    color: 'white',
-    fontSize: 18,
-    fontWeight: '600',
-    marginLeft: 12,
   },
   generateButton: {
+    flex: 1,
     backgroundColor: '#34C759',
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: 28,
-    paddingVertical: 14,
+    justifyContent: 'center',
+    paddingHorizontal: 20,
+    paddingVertical: 16,
     borderRadius: 16,
-    marginBottom: 40,
-    shadowColor: '#34C759',
-    shadowOffset: {
-      width: 0,
-      height: 4,
-    },
-    shadowOpacity: 0.3,
-    shadowRadius: 8,
-    elevation: 8,
   },
-  generateButtonText: {
+  buttonText: {
     color: 'white',
     fontSize: 16,
     fontWeight: '600',
-    marginLeft: 10,
+    marginLeft: 8,
   },
   features: {
     flexDirection: 'row',

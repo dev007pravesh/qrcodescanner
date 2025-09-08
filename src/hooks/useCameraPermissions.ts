@@ -1,9 +1,9 @@
 import { useEffect } from 'react';
-import { useCameraPermissions } from 'expo-camera';
+import { useCameraPermissions as useExpoCameraPermissions } from 'expo-camera';
 import { Alert } from 'react-native';
 
 export const useCameraPermissions = () => {
-  const [permission, requestPermission] = useCameraPermissions();
+  const [permission, requestPermission] = useExpoCameraPermissions();
 
   useEffect(() => {
     if (permission && !permission.granted) {
