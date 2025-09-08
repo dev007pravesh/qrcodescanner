@@ -16,10 +16,10 @@ import {
 import { StatusBar } from 'expo-status-bar';
 import { Ionicons } from '@expo/vector-icons';
 import * as MediaLibrary from 'expo-media-library';
-import { ScanResultModalProps, ScanHistoryItem } from '../types';
+import { ScanResultDisplayProps, ScanHistoryItem } from '../types';
 import { isUrl, isImageUrl, getDataType, formatTimestamp } from '../utils';
 
-const ScanResultModal: React.FC<ScanResultModalProps> = ({
+const ScanResultDisplay: React.FC<ScanResultDisplayProps> = ({
   visible,
   onClose,
   onScanAgain,
@@ -313,7 +313,7 @@ const styles = StyleSheet.create({
   },
   modalCloseButton: {
     padding: 8,
-    borderRadius: 20,
+    borderRadius: 16,
     backgroundColor: '#f0f0f0',
   },
   modalContent: {
@@ -424,7 +424,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#007AFF',
     paddingHorizontal: 16,
     paddingVertical: 8,
-    borderRadius: 20,
+    borderRadius: 16,
   },
   retryButtonText: {
     color: 'white',
@@ -481,7 +481,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingHorizontal: 20,
     paddingVertical: 12,
-    borderRadius: 25,
+    borderRadius: 16,
     backgroundColor: '#007AFF',
     marginBottom: 12,
     minWidth: '30%',
@@ -561,4 +561,4 @@ const styles = StyleSheet.create({
   },
 });
 
-export default ScanResultModal;
+export default ScanResultDisplay;

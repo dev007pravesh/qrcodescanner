@@ -1,12 +1,13 @@
 {
   "expo": {
-    "name": "QRcode-scanner",
-    "slug": "QRcode-scanner",
+    "name": "QR Code Scanner & Generator",
+    "slug": "qr-code-scanner-generator",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "description": "A modern QR code scanner and generator app with beautiful UI",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",

@@ -3,9 +3,9 @@ import { View, StyleSheet, TouchableOpacity, Text } from 'react-native';
 import { CameraView, useCameraPermissions } from 'expo-camera';
 import { StatusBar } from 'expo-status-bar';
 import { Ionicons } from '@expo/vector-icons';
-import { QRScannerProps } from '../types';
+import { CameraScannerProps } from '../types';
 
-const QRScanner: React.FC<QRScannerProps> = ({ onScan, onClose, scanned }) => {
+const CameraScanner: React.FC<CameraScannerProps> = ({ onScan, onClose, scanned }) => {
   const [permission, requestPermission] = useCameraPermissions();
 
   const handleBarCodeScanned = ({ type, data }: { type: string; data: string }) => {
@@ -109,7 +109,7 @@ const styles = StyleSheet.create({
   },
   closeButton: {
     backgroundColor: 'rgba(0,0,0,0.5)',
-    borderRadius: 20,
+    borderRadius: 16,
     padding: 8,
   },
   scannerArea: {
@@ -191,7 +191,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#007AFF',
     paddingHorizontal: 32,
     paddingVertical: 16,
-    borderRadius: 25,
+    borderRadius: 16,
   },
   permissionButtonText: {
     color: 'white',
@@ -204,4 +204,4 @@ const styles = StyleSheet.create({
   },
 });
 
-export default QRScanner;
+export default CameraScanner;

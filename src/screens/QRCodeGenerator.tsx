@@ -16,7 +16,7 @@ import {
 import { StatusBar } from 'expo-status-bar';
 import { Ionicons } from '@expo/vector-icons';
 
-interface QRGeneratorProps {
+interface QRCodeGeneratorProps {
   onNavigateToScanner: () => void;
 }
 
@@ -26,7 +26,7 @@ interface UserData {
   email: string;
 }
 
-const QRGenerator: React.FC<QRGeneratorProps> = ({ onNavigateToScanner }) => {
+const QRCodeGenerator: React.FC<QRCodeGeneratorProps> = ({ onNavigateToScanner }) => {
   const [userData, setUserData] = useState<UserData>({
     name: '',
     age: '',
@@ -511,4 +511,4 @@ const styles = StyleSheet.create({
   },
 });
 
-export default QRGenerator;
+export default QRCodeGenerator;
