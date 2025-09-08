@@ -9,10 +9,16 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
     "expo": "~53.0.22",
+    "expo-barcode-scanner": "^13.0.1",
+    "expo-camera": "^16.1.11",
+    "expo-media-library": "~17.1.7",
+    "expo-permissions": "^14.4.0",
     "expo-status-bar": "~2.2.3",
     "react": "19.0.0",
-    "react-native": "0.79.6"
+    "react-native": "0.79.6",
+    "react-native-svg": "^15.12.1"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
